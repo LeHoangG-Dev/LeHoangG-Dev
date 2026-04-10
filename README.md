@@ -47,6 +47,7 @@
 
 - GitHub: https://github.com/LeHoangG-Dev  
 - LinkedIn: https://www.linkedin.com/in/l%C3%AA-ho%C3%A0ng-178560402/
+- Email: ngolehoangpp@gmail.com
 
 ---
 
